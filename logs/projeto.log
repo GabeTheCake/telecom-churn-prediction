@@ -1,0 +1,110 @@
+2026-03-03 14:50:56,079 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 14:50:56,188 - INFO - Logistic Regression ROC-AUC: 0.8345
+2026-03-03 14:50:57,652 - INFO - Random Forest ROC-AUC: 0.8218
+2026-03-03 14:50:57,652 - INFO - Best model selected: Logistic Regression
+2026-03-03 14:51:56,831 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 14:51:56,948 - INFO - Logistic Regression ROC-AUC: 0.8345
+2026-03-03 14:51:58,263 - INFO - Random Forest ROC-AUC: 0.8218
+2026-03-03 14:51:58,264 - INFO - Best model selected: Logistic Regression
+2026-03-03 14:51:58,835 - INFO - Pipeline finished successfully
+2026-03-03 14:59:19,094 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 14:59:19,202 - INFO - Logistic Regression ROC-AUC: 0.8345
+2026-03-03 14:59:20,481 - INFO - Random Forest ROC-AUC: 0.8218
+2026-03-03 14:59:20,481 - INFO - Best model selected: Logistic Regression
+2026-03-03 14:59:21,093 - INFO - Best threshold: 0.296 | F1: 0.6302
+2026-03-03 14:59:21,096 - INFO - Customers at risk: 550
+2026-03-03 14:59:21,096 - INFO - Annual Revenue at Risk: $498,291.60
+2026-03-03 14:59:21,154 - INFO - Pipeline finished successfully
+2026-03-03 15:08:32,890 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 15:08:32,999 - INFO - Logistic Regression ROC-AUC: 0.8345
+2026-03-03 15:08:34,239 - INFO - Random Forest ROC-AUC: 0.8218
+2026-03-03 15:08:34,239 - INFO - Best model selected: Logistic Regression
+2026-03-03 15:08:34,912 - INFO - Best threshold: 0.296 | F1: 0.6302
+2026-03-03 15:08:34,915 - INFO - Customers at risk: 550
+2026-03-03 15:08:34,916 - INFO - Annual Revenue at Risk: $498,291.60
+2026-03-03 15:10:38,714 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 15:10:38,822 - INFO - Logistic Regression ROC-AUC: 0.8345
+2026-03-03 15:10:40,056 - INFO - Random Forest ROC-AUC: 0.8218
+2026-03-03 15:10:40,056 - INFO - Best model selected: Logistic Regression
+2026-03-03 15:11:55,178 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 15:11:55,279 - INFO - Logistic Regression ROC-AUC: 0.8345
+2026-03-03 15:11:56,513 - INFO - Random Forest ROC-AUC: 0.8218
+2026-03-03 15:11:56,513 - INFO - Best model selected: Logistic Regression
+2026-03-03 15:11:57,148 - INFO - Best threshold: 0.296 | F1: 0.6302
+2026-03-03 15:11:57,152 - INFO - Customers at risk: 550
+2026-03-03 15:11:57,152 - INFO - Annual Revenue at Risk: $498,291.60
+2026-03-03 15:17:47,076 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 15:17:47,179 - INFO - Logistic Regression ROC-AUC: 0.8345
+2026-03-03 15:17:48,329 - INFO - Random Forest ROC-AUC: 0.8218
+2026-03-03 15:17:48,330 - INFO - Best model selected: Logistic Regression
+2026-03-03 15:17:48,969 - INFO - Best threshold: 0.296 | F1: 0.6302
+2026-03-03 15:17:48,972 - INFO - Customers at risk: 550
+2026-03-03 15:17:48,972 - INFO - Annual Revenue at Risk: $498,291.60
+2026-03-03 15:17:49,026 - INFO - Pipeline finished successfully
+2026-03-03 15:20:51,319 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 15:20:51,458 - INFO - Logistic Regression ROC-AUC: 0.8345
+2026-03-03 15:20:53,213 - INFO - Random Forest ROC-AUC: 0.8221
+2026-03-03 15:20:53,639 - INFO - XGBoost ROC-AUC: 0.8354
+2026-03-03 15:20:53,639 - INFO - Best model selected: XGBoost
+2026-03-03 15:28:05,629 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 15:28:05,769 - INFO - Logistic Regression ROC-AUC: 0.8345
+2026-03-03 15:32:28,385 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 15:32:28,534 - INFO - Logistic Regression ROC-AUC: 0.8364
+2026-03-03 15:32:30,269 - INFO - Random Forest ROC-AUC: 0.8196
+2026-03-03 15:32:30,578 - INFO - XGBoost ROC-AUC: 0.8335
+2026-03-03 15:32:30,579 - INFO - Best model selected: Logistic Regression
+2026-03-03 15:32:31,188 - INFO - Best threshold: 0.427 | F1: 0.6272
+2026-03-03 15:32:31,191 - INFO - Customers at risk: 420
+2026-03-03 15:32:31,192 - INFO - Annual Revenue at Risk: $389,357.40
+2026-03-03 15:32:31,248 - INFO - Pipeline finished successfully
+2026-03-03 16:39:54,622 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 16:41:42,583 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 16:51:34,771 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 16:51:36,845 - INFO - Logistic Regression ROC-AUC: 0.8458 (+/- 0.0089)
+2026-03-03 16:52:07,560 - INFO - Random Forest ROC-AUC: 0.8376 (+/- 0.0096)
+2026-03-03 16:54:55,523 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 16:55:43,711 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 16:55:48,261 - INFO - Logistic Regression ROC-AUC: 0.8458 (+/- 0.0089)
+2026-03-03 16:56:21,833 - INFO - Random Forest ROC-AUC: 0.8376 (+/- 0.0096)
+2026-03-03 16:56:24,948 - INFO - XGBoost ROC-AUC: 0.8429 (+/- 0.0077)
+2026-03-03 16:56:25,245 - INFO - Best model selected: Logistic Regression
+2026-03-03 16:56:25,864 - INFO - Best threshold: 0.443 | F1: 0.8670
+2026-03-03 16:56:25,867 - INFO - Customers at risk: 348
+2026-03-03 16:56:25,867 - INFO - Annual Revenue at Risk: $317,344.80
+2026-03-03 16:56:25,920 - INFO - Pipeline finished successfully
+2026-03-03 17:02:37,298 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 17:02:39,154 - INFO - Logistic Regression ROC-AUC: 0.8443 (+/- 0.0087)
+2026-03-03 17:02:58,643 - INFO - Random Forest ROC-AUC: 0.8354 (+/- 0.0080)
+2026-03-03 17:03:00,973 - INFO - XGBoost ROC-AUC: 0.8408 (+/- 0.0092)
+2026-03-03 17:03:01,230 - INFO - Best model selected: Logistic Regression
+2026-03-03 17:03:01,909 - INFO - Pipeline finished successfully
+2026-03-03 17:20:12,170 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 17:20:14,062 - INFO - Logistic Regression ROC-AUC: 0.8443 (+/- 0.0087)
+2026-03-03 17:20:33,929 - INFO - Random Forest ROC-AUC: 0.8354 (+/- 0.0080)
+2026-03-03 17:20:36,369 - INFO - XGBoost ROC-AUC: 0.8408 (+/- 0.0092)
+2026-03-03 17:20:36,626 - INFO - Best model selected: Logistic Regression
+2026-03-03 17:21:16,370 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 17:21:18,246 - INFO - Logistic Regression ROC-AUC: 0.8443 (+/- 0.0087)
+2026-03-03 17:21:38,795 - INFO - Random Forest ROC-AUC: 0.8354 (+/- 0.0080)
+2026-03-03 17:21:41,158 - INFO - XGBoost ROC-AUC: 0.8408 (+/- 0.0092)
+2026-03-03 17:21:41,414 - INFO - Best model selected: Logistic Regression
+2026-03-03 17:21:42,064 - INFO - Pipeline finished successfully
+2026-03-03 17:42:46,437 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 17:43:32,911 - INFO - Starting Churn Prediction Pipeline
+2026-03-03 17:43:35,807 - INFO - Logistic Regression ROC-AUC: 0.8444 (+/- 0.0089)
+2026-03-03 17:44:00,718 - INFO - Random Forest ROC-AUC: 0.8354 (+/- 0.0080)
+2026-03-03 17:44:03,386 - INFO - XGBoost ROC-AUC: 0.8408 (+/- 0.0092)
+2026-03-03 17:44:03,654 - INFO - Best model selected: Logistic Regression
+2026-03-03 17:44:04,338 - INFO - Pipeline finished successfully
+2026-03-04 14:53:08,640 - INFO - Starting Churn Prediction Pipeline
+2026-03-04 14:53:11,374 - INFO - Logistic Regression ROC-AUC: 0.8444 (+/- 0.0089)
+2026-03-04 14:53:33,157 - INFO - Random Forest ROC-AUC: 0.8354 (+/- 0.0080)
+2026-03-04 14:53:35,628 - INFO - XGBoost ROC-AUC: 0.8408 (+/- 0.0092)
+2026-03-04 14:53:35,881 - INFO - Best model selected: Logistic Regression
+2026-03-04 14:53:37,147 - INFO - Pipeline finished successfully
+2026-03-04 14:57:11,541 - INFO - Starting Churn Prediction Pipeline
+2026-03-04 14:57:14,189 - INFO - Logistic Regression ROC-AUC: 0.8436 (+/- 0.0094)
+2026-03-04 14:57:31,759 - INFO - Random Forest ROC-AUC: 0.8340 (+/- 0.0073)
+2026-03-04 14:57:33,457 - INFO - XGBoost ROC-AUC: 0.8396 (+/- 0.0088)
+2026-03-04 14:57:33,589 - INFO - Best model selected: Logistic Regression
+2026-03-04 14:57:34,257 - INFO - Pipeline finished successfully
