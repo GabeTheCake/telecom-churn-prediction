@@ -1,10 +1,6 @@
 # 📉 Predição de Churn com Machine Learning
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)  
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green)  
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Classification-orange)  
-![XGBoost](https://img.shields.io/badge/XGBoost-Gradient%20Boosting-red)  
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)  ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green)  ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Classification-orange)  ![XGBoost](https://img.shields.io/badge/XGBoost-Gradient%20Boosting-red)  ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 Projeto de Data Science focado em **previsão de cancelamento de clientes (Customer Churn)**, utilizando modelos supervisionados, otimização de threshold, interpretabilidade com SHAP e simulação de impacto financeiro.
 
