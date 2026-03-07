@@ -4,6 +4,7 @@ import joblib
 
 st.set_page_config(
     page_title="Churn Prediction | Telecom",
+    page_icon="🧠",
     layout="wide"
 )
 
